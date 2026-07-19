@@ -4,9 +4,12 @@ picker.py is relatively small but versatile open-sourced project. After my last 
 - Replace the values (indicated by ##) to your liking.
 ## Values
 start_shortcut = "`" # The shortcut to start the program every time it is pressed.
+
 end_shortcut = "p" # The shortcut to end the program every time it is pressed.
+
 cooldown = 3 # The cooldown between every use, higher increments will make the program slower but more stable.
-max_colors = 100000 # The maximum amount of colors before teh program refuses to output anything, by default this cap effectively does not exist.
+
+max_colors = 100000 # The maximum amount of colors before teh program refuses to output anything. By default this cap effectively does not exist.
 ## Functions
 #### get_image 
 Activates the windows snipping tool and copies the image acquired from the clipboard after a set time.
